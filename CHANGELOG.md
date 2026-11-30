@@ -1,3 +1,8 @@
+# 2026-11-30 — search vault filenames
+
+- Vault search also matches case-insensitive substrings in document filenames. Filename hits appear first. A document matching both its name and body appears once, with its existing content snippet.
+- Recovery point: `baseline/before-filename-search-2026-11-30` at `0cb45e2`. The previous `vault_search` definition is in `migrations/001_vault.sql`.
+
 # 2026-11-28 — isolated Reddit on-phone capture experiment
 
 - Add a separately named, signed Reddit to Vaulted Test Shortcut. The existing signed Save to Vaulted file and workflow are unchanged. Preserve baseline/before-reddit-phone-fetch-2026-11-28 at 86b2f8b.
